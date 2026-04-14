@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>維修紀錄示範 / Repair Record Demo</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-page="repair">
+  <header class="site-header site-header-compact">
+    <div class="wrap">
+      <a class="back-link" id="repair-back-link" href="../index.html">← 返回首頁 / Back to home</a>
+      <p class="eyebrow">百事益維修作業 / BestAI Repair Workflow</p>
+      <h1 id="repair-title">載入維修案件中... / Loading repair case...</h1>
+      <p id="repair-subtitle" class="lead compact"></p>
+    </div>
+  </header>
+
+  <main class="wrap page-layout">
+    <section class="panel">
+      <div id="repair-error" class="error hidden" role="alert"></div>
+      <div id="repair-loading" class="muted">載入案件資料中... / Loading case data...</div>
+
+      <div id="repair-shell" class="hidden">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <h2>收件摘要 / Intake Summary</h2>
+            <div id="repair-summary" class="field-list"></div>
+          </div>
+          <div class="hero-card">
+            <h2>GS1 / RESTful 動作</h2>
+            <div class="api-card">
+              <p><strong>GET</strong> <span id="repair-get-endpoint" class="mono"></span></p>
+              <p><strong>PUT</strong> <span id="repair-put-endpoint" class="mono"></span></p>
+              <p class="muted small">靜態示範以表單送出 + `localStorage` 模擬更新筆電 DPP。</p>
+            </div>
+          </div>
+        </div>
+
+        <form id="repair-form" class="form-grid">
+          <label class="field">
+            <span>維修單號 / Repair Order</span>
+            <input id="repair-order-id" type="text" required>
+          </label>
+          <label class="field">
+            <span>維修商 / Service Provider</span>
+            <input id="repair-provider" type="text" required>
+          </label>
+          <label class="field">
+            <span>收件日期 / Intake Date</span>
+            <input id="repair-intake-date" type="date" required>
+          </label>
+          <label class="field">
+            <span>完修日期 / Completed Date</span>
+            <input id="repair-completed-date" type="date" required>
+          </label>
+          <label class="field field-span-2">
+            <span>客訴問題 / Reported Issue</span>
+            <textarea id="repair-issue" rows="3" required></textarea>
+          </label>
+          <label class="field field-span-2">
+            <span>檢測結果 / Diagnosis</span>
+            <textarea id="repair-diagnosis" rows="3" required></textarea>
+          </label>
+          <label class="field field-span-2">
+            <span>維修措施 / Repair Actions</span>
+            <textarea id="repair-actions" rows="3" required></textarea>
+          </label>
+          <label class="field field-span-2">
+            <span>更換零件（逗號分隔）/ Replaced Parts</span>
+            <input id="repair-parts" type="text" placeholder="例如 Mainboard MB-TM14, Keyboard KB-CH-TM14">
+          </label>
+          <label class="field field-span-2">
+            <span>更新後 DPP 摘要 / DPP Update Summary</span>
+            <textarea id="repair-summary-text" rows="3" required></textarea>
+          </label>
+          <div class="form-actions field-span-2">
+            <button class="btn" type="submit">寫入維修紀錄到 DPP / Update Laptop DPP</button>
+            <a id="repair-passport-link" class="btn btn-secondary" href="#">查看更新後 DPP / View Updated DPP</a>
+          </div>
+        </form>
+
+        <div id="repair-result" class="result-card hidden" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/qr.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

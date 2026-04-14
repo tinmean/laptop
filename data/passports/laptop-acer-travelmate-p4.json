@@ -1,0 +1,69 @@
+{
+  "identification": {
+    "uid": "01/04711234560011/21/TM14P-240301-000123",
+    "gtin": "04711234560011",
+    "serialNumber": "TM14P-240301-000123",
+    "brand": "Acer",
+    "modelId": "TM-P4-14-52",
+    "modelName": "Acer TravelMate P4 14",
+    "category": "商務筆電 / Business Laptop",
+    "ownerName": "宏遠顧問股份有限公司 IT 資產 014",
+    "ownerOrganization": "宏遠顧問股份有限公司",
+    "ownerContact": "it-admin@example.com"
+  },
+  "device": {
+    "cpu": "Intel Core Ultra 5 125U",
+    "memory": "16 GB LPDDR5",
+    "storage": "512 GB NVMe SSD",
+    "display": "14-inch WUXGA",
+    "operatingSystem": "Windows 11 Pro",
+    "manufacturedDate": "2024-03-01",
+    "materialComposition": [
+      "鋁合金外殼 / Aluminum chassis",
+      "PCR 塑膠 28% / 28% post-consumer recycled plastic"
+    ],
+    "repairabilityScore": "7.5 / 10"
+  },
+  "ownership": {
+    "warrantyStatus": "延長保固至 2027-03-01 / Extended warranty until 2027-03-01",
+    "assetTag": "HY-IT-014",
+    "deploymentSite": "台北辦公室 / Taipei Office"
+  },
+  "repairStatus": {
+    "currentStatus": "待檢修 / Awaiting repair",
+    "lastRepairProvider": "百事益股份有限公司",
+    "lastRepairCompletedDate": "2025-11-21",
+    "lastRepairSummary": "曾處理鍵盤背光異常，更換鍵盤排線。"
+  },
+  "environmentalCompliance": {
+    "energyStar": "8.0",
+    "epeat": "Gold",
+    "batteryReplaceable": "需由授權維修商拆裝 / Service replaceable",
+    "recycledPackaging": "紙材 95% / 95% fiber-based packaging"
+  },
+  "serviceHistory": {
+    "records": [
+      {
+        "orderId": "BSI-ACER-20251121-013",
+        "serviceProvider": "百事益股份有限公司",
+        "intakeDate": "2025-11-20",
+        "completedDate": "2025-11-21",
+        "issue": "鍵盤背光間歇失效。",
+        "diagnosis": "排線接觸不良。",
+        "repairActions": "重新固定排線並更換鍵盤模組。",
+        "replacedParts": [
+          "Keyboard module KB-TM14"
+        ],
+        "dppSummary": "已完成鍵盤模組更換，功能恢復正常。",
+        "updatedAt": "2025-11-21T10:24:00+08:00"
+      }
+    ]
+  },
+  "platformStatus": {
+    "lastUploadStatus": "已同步 / Synced",
+    "lastSyncAt": "2025-11-21T10:32:15+08:00",
+    "lastPlatformMessage": "環境部平台已接收並更新本機維修紀錄。",
+    "lastSubmissionTicket": "MOENV-DPP-20251121-103215",
+    "lastSubmittedBy": "百事益股份有限公司"
+  }
+}

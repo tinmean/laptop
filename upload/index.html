@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>上傳示範 / Upload Demo</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-page="upload">
+  <header class="site-header site-header-compact">
+    <div class="wrap">
+      <a class="back-link" id="upload-back-link" href="../index.html">← 返回首頁 / Back to home</a>
+      <p class="eyebrow">環境部平台上傳示範 / MOENV Upload Demo</p>
+      <h1 id="upload-title">載入上傳示範中... / Loading upload demo...</h1>
+      <p id="upload-subtitle" class="lead compact"></p>
+    </div>
+  </header>
+
+  <main class="wrap page-layout">
+    <section class="panel">
+      <div id="upload-error" class="error hidden" role="alert"></div>
+      <div id="upload-loading" class="muted">載入資料中... / Loading data...</div>
+
+      <div id="upload-shell" class="hidden">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <h2>模擬 API 動作 / Simulated API Action</h2>
+            <div class="api-card">
+              <p><strong>POST</strong> <span class="mono">https://dpp.moenv.gov.tw/api/v1/passports/laptops/repair-records</span></p>
+              <p class="muted small">這裡不會真的連到外部平台，而是用靜態資料與本機狀態模擬上傳成功回應。</p>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>目前狀態 / Current Status</h2>
+            <div id="upload-status-card" class="field-list"></div>
+          </div>
+        </div>
+
+        <div class="two-column">
+          <section class="section-card">
+            <h2>待上傳維修紀錄 / Pending Repair Record</h2>
+            <div id="upload-repair-card"></div>
+          </section>
+
+          <section class="section-card">
+            <h2>上傳 Payload 預覽 / Payload Preview</h2>
+            <pre id="upload-payload" class="json-preview"></pre>
+          </section>
+        </div>
+
+        <div class="form-actions">
+          <button id="upload-submit" class="btn" type="button">模擬上傳到環境部平台 / Simulate Upload</button>
+          <a id="upload-passport-link" class="btn btn-secondary" href="#">回 DPP 查看結果 / View DPP</a>
+        </div>
+
+        <div id="upload-result" class="result-card hidden" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/qr.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

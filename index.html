@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>筆電 DPP 維修示範 / Laptop DPP Repair Demo</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Acer 筆電 DPP 示範 / Acer Laptop DPP Demo</p>
+      <h1>百事益維修更新 Acer 筆電數位產品護照</h1>
+      <p class="lead">
+        這是一個純靜態 GitHub Pages 示範，模擬百事益取得客戶 Acer 筆電後，新增維修紀錄並上傳到環境部產品數位護照平台。<br>
+        This static demo shows BestAI servicing an Acer laptop, updating its DPP record, and simulating upload to the MOENV DPP platform.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap home-layout">
+    <section class="panel">
+      <div class="panel-head">
+        <h2>查找筆電護照 / Find a Laptop Passport</h2>
+        <p>可依 UID、GTIN、序號、型號、品牌或持有人搜尋。 / Search by UID, GTIN, serial number, model, brand, or owner.</p>
+      </div>
+      <label class="field">
+        <span>搜尋 / Search</span>
+        <input id="product-search" type="search" placeholder="例如 TM14P-240301-000123、Acer 或 百事益 / e.g. ...">
+      </label>
+      <div id="home-status" class="muted" aria-live="polite"></div>
+      <div id="product-list" class="card-list" aria-live="polite"></div>
+    </section>
+
+    <section class="panel panel-note">
+      <h2>示範流程 / Demo Flow</h2>
+      <ol class="flow-list">
+        <li>公開 DPP 頁面：查看 Acer 筆電目前的產品護照與維修歷程。</li>
+        <li>維修示範頁：模擬百事益收件、診斷、換料、完修並更新 DPP。</li>
+        <li>上傳示範頁：模擬把本次維修紀錄上傳到 `dpp.moenv.gov.tw`。</li>
+      </ol>
+      <ul>
+        <li>URL 採 GS1 Digital Link 風格：`/laptop/p/01/.../21/...`。</li>
+        <li>維修與上傳頁則用 RESTful 風格動作路徑：`/laptop/repair/01/.../21/...`、`/laptop/upload/01/.../21/...`。</li>
+        <li>本示範無後端，維修更新與上傳結果以瀏覽器 `localStorage` 模擬。</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="./assets/qr.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

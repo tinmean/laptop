@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>筆電 DPP / Laptop DPP</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body data-page="passport">
+  <header class="site-header site-header-compact">
+    <div class="wrap">
+      <a class="back-link" href="../index.html">← 返回首頁 / Back to home</a>
+      <p class="eyebrow">筆電 DPP / Laptop Passport</p>
+      <h1 id="passport-title">載入中... / Loading...</h1>
+      <p id="passport-subtitle" class="lead compact"></p>
+    </div>
+  </header>
+
+  <main class="wrap page-layout">
+    <section class="panel">
+      <div id="passport-error" class="error hidden" role="alert"></div>
+      <div id="passport-loading" class="muted">載入筆電護照中... / Loading passport...</div>
+
+      <div id="passport-shell" class="hidden">
+        <div class="passport-top">
+          <div class="passport-actions">
+            <div class="action-grid">
+              <a id="repair-link" class="btn" href="#">維修示範 / Repair Demo</a>
+              <a id="upload-link" class="btn btn-secondary" href="#">上傳示範 / Upload Demo</a>
+            </div>
+            <button id="download-json" class="btn btn-secondary" type="button">下載目前 DPP JSON / Download JSON</button>
+            <label class="field field-inline">
+              <span>護照內搜尋 / Search within passport</span>
+              <input id="passport-search" type="search" placeholder="搜尋型號、零件、維修內容、平台回應 / Filter fields">
+            </label>
+          </div>
+          <div class="qr-card">
+            <h2>QR 碼 / GS1 Digital Link</h2>
+            <div id="qr-target" class="qr-target" aria-label="QR code"></div>
+            <p id="qr-text" class="mono small"></p>
+          </div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Access views">
+          <button id="tab-public" class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-public">公開資料 / Public</button>
+          <button id="tab-restricted" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-restricted">受限資料（概念）/ Restricted</button>
+        </div>
+
+        <section id="panel-public" class="tab-panel" role="tabpanel" aria-labelledby="tab-public">
+          <div id="passport-sections"></div>
+          <p id="search-empty" class="muted hidden">找不到符合篩選條件的欄位。 / No visible fields match the filter.</p>
+        </section>
+
+        <section id="panel-restricted" class="tab-panel hidden" role="tabpanel" aria-labelledby="tab-restricted">
+          <div class="panel-note">
+            <h2>受限資料概念 / Restricted Data Concept</h2>
+            <p>
+              在真實系統中，維修商、品牌商、監管機關與最終用戶看到的欄位不會完全相同。此示範只呈現公開版本，受限資料頁僅用來說明：
+              實際平台會依角色、授權與法規要求（例如維修憑證、零件批次、稽核資料）控制可見資訊。
+            </p>
+            <ul>
+              <li>可能受限：客戶聯絡方式、完整維修工單、內部零件成本、平台 API token。</li>
+              <li>可能公開：產品識別、維修摘要、完修日期、上傳狀態。</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/qr.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting...</title>
+</head>
+<body>
+  <script>
+    (function () {
+      var path = window.location.pathname || "/";
+      var search = window.location.search || "";
+      var hash = window.location.hash || "";
+      var actions = ["p", "repair", "upload"];
+
+      function withSearch(target) {
+        if (search && search.indexOf("uid=") === -1) {
+          return target + (target.indexOf("?") === -1 ? "?" : "&") + search.replace(/^\?/, "");
+        }
+        return target;
+      }
+
+      function redirect(action, uid, prefix) {
+        window.location.replace(withSearch(prefix + "/" + action + "/?uid=" + encodeURIComponent(uid) + hash));
+      }
+
+      for (var i = 0; i < actions.length; i += 1) {
+        var marker = "/" + actions[i] + "/";
+        var idx = path.indexOf(marker);
+        if (idx !== -1) {
+          var rest = path.slice(idx + marker.length).replace(/^index\.html\/?/, "").replace(/\/+$/, "");
+          if (rest) {
+            redirect(actions[i], decodeURIComponent(rest), path.slice(0, idx));
+            return;
+          }
+        }
+      }
+
+      var parts = path.replace(/\/+$/, "").split("/").filter(Boolean);
+      var ai01 = parts.indexOf("01");
+      var ai21 = parts.indexOf("21");
+      if (ai01 !== -1 && ai21 === ai01 + 2 && parts.length >= ai21 + 2) {
+        var uid = parts.slice(ai01, ai21 + 2).join("/");
+        var prefix = "/" + parts.slice(0, ai01).join("/");
+        redirect("p", uid, prefix === "/" ? "" : prefix);
+        return;
+      }
+
+      window.location.replace("./index.html");
+    })();
+  </script>
+</body>
+</html>

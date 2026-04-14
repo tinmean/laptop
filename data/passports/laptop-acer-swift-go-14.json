@@ -1,0 +1,54 @@
+{
+  "identification": {
+    "uid": "01/04711234560028/21/SFG14-240215-000058",
+    "gtin": "04711234560028",
+    "serialNumber": "SFG14-240215-000058",
+    "brand": "Acer",
+    "modelId": "SFG14-73",
+    "modelName": "Acer Swift Go 14",
+    "category": "輕薄筆電 / Thin-and-Light Laptop",
+    "ownerName": "陳小姐",
+    "ownerOrganization": "個人用戶 / Consumer Owner",
+    "ownerContact": "customer-demo@example.com"
+  },
+  "device": {
+    "cpu": "Intel Core Ultra 7 155H",
+    "memory": "32 GB LPDDR5X",
+    "storage": "1 TB NVMe SSD",
+    "display": "14-inch OLED 2.8K",
+    "operatingSystem": "Windows 11 Home",
+    "manufacturedDate": "2024-02-15",
+    "materialComposition": [
+      "鋁合金上蓋 / Aluminum lid",
+      "再生塑料鍵帽 / Recycled plastic keycaps"
+    ],
+    "repairabilityScore": "6.8 / 10"
+  },
+  "ownership": {
+    "warrantyStatus": "原廠保固至 2026-02-15 / Standard warranty until 2026-02-15",
+    "assetTag": "N/A",
+    "deploymentSite": "個人使用 / Personal use"
+  },
+  "repairStatus": {
+    "currentStatus": "正常使用中 / In service",
+    "lastRepairProvider": "",
+    "lastRepairCompletedDate": "",
+    "lastRepairSummary": ""
+  },
+  "environmentalCompliance": {
+    "energyStar": "8.0",
+    "epeat": "Silver",
+    "batteryReplaceable": "需由授權維修商拆裝 / Service replaceable",
+    "recycledPackaging": "紙材 92% / 92% fiber-based packaging"
+  },
+  "serviceHistory": {
+    "records": []
+  },
+  "platformStatus": {
+    "lastUploadStatus": "尚未有維修上傳紀錄 / No repair upload yet",
+    "lastSyncAt": "",
+    "lastPlatformMessage": "目前平台上沒有維修異動。",
+    "lastSubmissionTicket": "",
+    "lastSubmittedBy": ""
+  }
+}
