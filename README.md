@@ -1,4 +1,4 @@
-# Acer Laptop DPP Repair Demo
+# Laptop DPP Repair Demo
 
 This repo is a static GitHub Pages demo for an Acer laptop Digital Product Passport workflow.
 
